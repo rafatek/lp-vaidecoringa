@@ -61,13 +61,27 @@ module.exports = async function handler(req, res) {
     return res.status(405).json({ ok: false, error: 'Método não permitido.' });
   }
 
-  const webhookUrl = process.env.GOOGLE_SHEETS_WEBHOOK_URL;
+  const webhookUrl = String(process.env.GOOGLE_SHEETS_WEBHOOK_URL || '')
+    .trim()
+    .replace(/^["']|["']$/g, '');
   if (!webhookUrl) {
     console.error('Variável GOOGLE_SHEETS_WEBHOOK_URL não configurada.');
     return res.status(503).json({
       ok: false,
       code: 'WEBHOOK_NOT_CONFIGURED',
       error: 'Integração da lista de espera ainda não foi configurada no servidor.',
+    });
+  }
+
+  let parsedWebhookUrl;
+  try {
+    parsedWebhookUrl = new URL(webhookUrl);
+  } catch {
+    console.error('GOOGLE_SHEETS_WEBHOOK_URL inválida:', webhookUrl.slice(0, 60));
+    return res.status(500).json({
+      ok: false,
+      code: 'WEBHOOK_INVALID_URL',
+      error: 'URL da planilha inválida na configuração da Vercel (remova aspas ou espaços).',
     });
   }
 
@@ -97,7 +111,7 @@ module.exports = async function handler(req, res) {
   const utm = body.utm && typeof body.utm === 'object' ? body.utm : {};
 
   const record = {
-    secret: process.env.LEAD_WEBHOOK_SECRET || '',
+    secret: String(process.env.LEAD_WEBHOOK_SECRET || '').trim().replace(/^["']|["']$/g, ''),
     criado_em: formatBrazilTimestamp(),
     criado_em_iso: new Date().toISOString(),
     tipo,
@@ -123,7 +137,7 @@ module.exports = async function handler(req, res) {
   };
 
   try {
-    const response = await fetch(webhookUrl, {
+    const response = await fetch(parsedWebhookUrl.toString(), {
       method: 'POST',
       headers: { 'Content-Type': 'application/json' },
       body: JSON.stringify(record),
@@ -139,7 +153,15 @@ module.exports = async function handler(req, res) {
     }
 
     if (!response.ok || (parsed && parsed.ok === false)) {
-      console.error('Erro do Apps Script:', response.status, text.slice(0, 300));
+      const reason = parsed && parsed.error ? String(parsed.error) : '';
+      console.error('Erro do Apps Script:', response.status, reason || text.slice(0, 300));
+      if (reason === 'Unauthorized') {
+        return res.status(502).json({
+          ok: false,
+          code: 'WEBHOOK_UNAUTHORIZED',
+          error: 'Falha de autenticação com a planilha. Confira LEAD_WEBHOOK_SECRET e LEAD_SECRET.',
+        });
+      }
       return res.status(502).json({
         ok: false,
         error: 'Não foi possível salvar na planilha agora. Tente novamente em instantes.',

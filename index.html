@@ -4,18 +4,18 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Vai de Coringa — Faltou gente? Vai de Coringa.</title>
-  <meta name="description" content="Plataforma que conecta empresas com folga, falta ou pico a profissionais prontos para cobrir o turno — com 100% no Pix para quem trabalha. Estreia em 15/01/2027.">
+  <meta name="description" content="Cobertura de folga, falta e pico para empresas. Profissionais recebem 100% no Pix. Estreia do aplicativo em 15 de janeiro de 2027.">
   <meta name="theme-color" content="#101010">
 
   <!-- Open Graph / Compartilhamento -->
   <meta property="og:type" content="website">
   <meta property="og:locale" content="pt_BR">
   <meta property="og:title" content="Vai de Coringa — Faltou gente? Vai de Coringa.">
-  <meta property="og:description" content="Conectamos quem abre todo dia com profissionais prontos para cobrir folga, falta e pico. 100% no Pix para quem trabalha. Estreia em 15/01/2027.">
+  <meta property="og:description" content="Empresas cobrem o turno. Profissionais recebem 100% no Pix. Estreia em 15/01/2027.">
   <meta property="og:image" content="assets/images/hero-parceria.jpg">
   <meta name="twitter:card" content="summary_large_image">
   <meta name="twitter:title" content="Vai de Coringa — Faltou gente? Vai de Coringa.">
-  <meta name="twitter:description" content="A escala fechou. A casa abriu. Entre na lista de espera para a estreia em 15 de janeiro de 2027.">
+  <meta name="twitter:description" content="A escala fechou. A casa abriu. Entre na lista de espera.">
 
   <!-- Favicon oficial (A Coroa) -->
   <link rel="icon" type="image/svg+xml" href="assets/coroa-logo.svg">
@@ -31,13 +31,12 @@
   <link rel="stylesheet" href="styles/components.css">
   <link rel="stylesheet" href="styles/motion.css">
 
-  <!-- Ativa estados de animação imediatamente antes da pintura -->
   <script>document.documentElement.classList.add('js-ready');</script>
 </head>
 <body>
   <a class="skip-link" href="#conteudo">Pular para o conteúdo</a>
 
-  <!-- Header fixo minimalista + barra dourada de progresso -->
+  <!-- Header limpo + barra dourada de progresso -->
   <header class="site-header" id="site-header">
     <div class="wrap nav">
       <a class="logo" href="#topo" aria-label="Vai de Coringa — início">
@@ -55,19 +54,15 @@
       </a>
 
       <nav class="nav-links" aria-label="Navegação principal">
-        <a href="#dois-lados">Dois lados</a>
         <a href="#como-funciona">Como funciona</a>
+        <a href="#dois-lados">Para quem é</a>
         <a href="#funcoes">Funções</a>
         <a href="#perguntas">Perguntas</a>
       </nav>
 
       <div class="nav-actions">
-        <span class="nav-date-pill" aria-label="Estreia do aplicativo em 15 de janeiro">
-          <i aria-hidden="true"></i>
-          Estreia 15 jan
-        </span>
         <button type="button" class="btn btn--dark btn--sm" data-flow="empresa">
-          Entrar na lista
+          Lista de espera
         </button>
       </div>
     </div>
@@ -75,7 +70,7 @@
   </header>
 
   <main id="conteudo">
-    <!-- 1. Hero Unificado (Empresas & Profissionais já nas primeiras linhas) -->
+    <!-- 1. Hero limpo: uma mensagem, duas portas, uma foto forte -->
     <section class="hero" id="topo">
       <svg class="crown-watermark hero-watermark" viewBox="0 0 100 100" aria-hidden="true">
         <path d="M18 72V38l18 16 14-28 14 28 18-16v34z" fill="currentColor"/>
@@ -88,7 +83,7 @@
         <div class="hero-grid">
           <div class="hero-content">
             <p class="eyebrow hero-enter" style="--delay: 40ms">
-              Plataforma de turnos · empresas e profissionais
+              Estreia · 15 de janeiro de 2027
             </p>
 
             <h1 id="hero-title">
@@ -96,243 +91,75 @@
               <span class="mask-line"><span><em class="accent">Vai de Coringa.</em></span></span>
             </h1>
 
-            <p class="hero-lead hero-enter" style="--delay: 180ms">
-              Conectamos <strong>empresas</strong> que precisam cobrir folga, falta ou pico com <strong>profissionais</strong> prontos para entrar em ação — com valor combinado antes de aceitar e <strong>100% no Pix</strong> para quem trabalha.
+            <p class="hero-lead hero-enter" style="--delay: 190ms">
+              Empresas cobrem folga, falta e pico.<br>
+              Profissionais recebem <strong>100% no Pix</strong>.
             </p>
 
-            <div class="hero-dual-pills hero-enter" style="--delay: 260ms">
-              <div class="hero-dual-item">
-                <span class="hdi-tag">Para empresas</span>
-                <p>Gente confirmada para a escala 5x2 e dias cheios.</p>
-              </div>
-              <div class="hero-dual-item">
-                <span class="hdi-tag">Para profissionais</span>
-                <p>Teu turno, perto de casa e 100% no Pix.</p>
-              </div>
-            </div>
-
-            <div class="cta-row hero-enter" style="--delay: 330ms">
+            <div class="cta-row hero-enter" style="--delay: 280ms">
               <button type="button" class="btn btn--dark" data-flow="empresa">
                 Quero contratar
                 <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
               </button>
               <button type="button" class="btn btn--gold" data-flow="profissional">
-                Sou coringa, quero turno
+                Quero trabalhar
                 <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
               </button>
             </div>
-
-            <p class="hero-micro hero-enter" style="--delay: 400ms">
-              Lista de espera em menos de 1 minuto, uma pergunta por vez. Sem compromisso.
-            </p>
           </div>
 
-          <!-- Composição editorial dupla (mostra os dois lados ao mesmo tempo) -->
           <div class="hero-media">
-            <div class="hero-mosaic">
-              <div class="hero-media-frame hero-media-frame--main">
-                <img
-                  class="hero-photo-static"
-                  data-hero-parallax="26"
-                  src="assets/images/hero-parceria.jpg"
-                  width="864"
-                  height="1152"
-                  fetchpriority="high"
-                  alt="Dono de restaurante e profissional coringa apertando as mãos em pé de igualdade sob luz natural"
-                >
-                <div class="hero-live-card" aria-label="Prévia ilustrativa de turno no aplicativo">
-                  <div class="hlc-top">
-                    <span class="hlc-badge">
-                      <span class="status-dot" aria-hidden="true"></span>
-                      Prévia do app
-                    </span>
-                    <span class="hlc-tag">Sábado · 18h–00h</span>
-                  </div>
-                  <div class="hlc-main">
-                    <div>
-                      <div class="hlc-title">Garçom confirmado</div>
-                      <div class="hlc-sub">Empresa e coringa alinhados antes do turno</div>
-                    </div>
-                    <div class="hlc-value tabular">
-                      <strong>R$ 150</strong>
-                      <span>100% no Pix</span>
-                    </div>
-                  </div>
-                </div>
-              </div>
-
-              <div class="hero-media-inset" aria-hidden="true">
-                <img
-                  data-hero-parallax="-20"
-                  src="assets/images/hero-profissional.jpg"
-                  width="864"
-                  height="1152"
-                  alt="Profissional brasileira conferindo turnos pelo celular em padaria iluminada"
-                >
-              </div>
+            <div class="hero-media-frame">
+              <img
+                class="hero-photo-static"
+                data-hero-parallax="24"
+                src="assets/images/hero-parceria.jpg"
+                width="864"
+                height="1152"
+                fetchpriority="high"
+                alt="Dono de restaurante e profissional coringa apertando as mãos em pé de igualdade sob luz natural"
+              >
             </div>
-            <p class="img-caption">Imagens ilustrativas · prévia conceitual do aplicativo</p>
-          </div>
-        </div>
-
-        <!-- Faixa Countdown editorial (tabular-nums) -->
-        <div class="launch-band" data-reveal>
-          <div class="launch-band__copy">
-            <span class="eyebrow eyebrow--on-dark">Lista de espera aberta</span>
-            <h2>O aplicativo estreia em 15 de janeiro de 2027.</h2>
-            <p>Entre agora para ser chamado primeiro quando abrirmos na sua cidade — seja para contratar ou para trabalhar como coringa.</p>
-          </div>
-          <div class="countdown" aria-label="Contagem regressiva para 15 de janeiro de 2027">
-            <div class="cd-unit"><b class="cd-val tabular" id="cd-d">--</b><span class="cd-lbl">dias</span></div>
-            <div class="cd-unit"><b class="cd-val tabular" id="cd-h">--</b><span class="cd-lbl">horas</span></div>
-            <div class="cd-unit"><b class="cd-val tabular" id="cd-m">--</b><span class="cd-lbl">min</span></div>
-            <div class="cd-unit"><b class="cd-val tabular" id="cd-s">--</b><span class="cd-lbl">seg</span></div>
+            <p class="img-caption">Imagem ilustrativa</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 2. Faixa de Categorias (Horizontal reta + resposta ao scroll) -->
+    <!-- 2. Faixa compacta de contagem regressiva + Ticker de categorias -->
+    <div class="launch-strip" data-reveal="fade">
+      <div class="wrap launch-strip__inner">
+        <span class="launch-strip__label">
+          <i aria-hidden="true"></i>
+          Contagem para a estreia · 15 jan
+        </span>
+        <div class="countdown-inline" aria-label="Contagem regressiva para 15 de janeiro de 2027">
+          <span class="cd-inline"><b class="cd-val tabular" id="cd-d">--</b><small>d</small></span>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <span class="cd-inline"><b class="cd-val tabular" id="cd-h">--</b><small>h</small></span>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <span class="cd-inline"><b class="cd-val tabular" id="cd-m">--</b><small>m</small></span>
+          <span class="cd-sep" aria-hidden="true">:</span>
+          <span class="cd-inline"><b class="cd-val tabular" id="cd-s">--</b><small>s</small></span>
+        </div>
+      </div>
+    </div>
+
     <div class="ticker" id="ticker" aria-label="Áreas e estabelecimentos atendidos">
       <div class="ticker-scroll-shift" id="ticker-shift">
         <div class="ticker-track" id="ticker-track"></div>
       </div>
     </div>
 
-    <!-- 3. Bento Grid: Dois Lados, Um Respeito -->
-    <section class="sec" id="dois-lados">
-      <div class="wrap">
-        <div class="sec-head" data-reveal>
-          <span class="eyebrow">Dois lados, um respeito</span>
-          <h2>
-            <span class="mask-line"><span>Quem contrata ganha escala.</span></span>
-            <span class="mask-line"><span>Quem trabalha ganha dignidade.</span></span>
-          </h2>
-          <p class="sec-sub">
-            Nada de improviso ou grupo de WhatsApp: coringa é classe profissional. A empresa publica o turno, o coringa aceita vendo tudo antes e o trabalho acontece.
-          </p>
-        </div>
-
-        <div class="bento">
-          <article class="bento-card bento-card--empresa" data-reveal style="--delay: 40ms">
-            <div>
-              <span class="eyebrow eyebrow--on-dark">Para empresas</span>
-              <h3>Contratar um coringa pro meu time</h3>
-              <p class="bento-card__desc">
-                Bar, restaurante, padaria, mercado, farmácia — quem abre todo dia não pode perder movimento por falta de gente na escala.
-              </p>
-              <ul class="check-list">
-                <li>
-                  <span class="check-icon" aria-hidden="true">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  </span>
-                  <span>Cobertura de folga 5x2, falta inesperada e pico</span>
-                </li>
-                <li>
-                  <span class="check-icon" aria-hidden="true">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  </span>
-                  <span>Confirmação dos dois lados antes do horário</span>
-                </li>
-                <li>
-                  <span class="check-icon" aria-hidden="true">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  </span>
-                  <span>Sem mensalidade para entrar na lista de espera</span>
-                </li>
-              </ul>
-            </div>
-            <div class="bento-card__foot">
-              <button type="button" class="btn btn--gold" data-flow="empresa">
-                Quero contratar
-                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
-              </button>
-              <span style="font-size:0.84rem;color:var(--on-dark-mut)">Condições finais na estreia</span>
-            </div>
-          </article>
-
-          <article class="bento-card bento-card--profissional" data-reveal style="--delay: 110ms">
-            <div>
-              <span class="eyebrow">Para profissionais</span>
-              <h3>Seja coringa. Teu turno, teu Pix.</h3>
-              <p class="bento-card__desc">
-                Você escolhe quando e onde trabalhar. Vê função, local, horário e valor inteiro antes de aceitar — sem desconto escondido.
-              </p>
-              <ul class="check-list">
-                <li>
-                  <span class="check-icon" aria-hidden="true">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  </span>
-                  <span>100% do valor do turno cai no teu Pix</span>
-                </li>
-                <li>
-                  <span class="check-icon" aria-hidden="true">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  </span>
-                  <span>Turno perto de casa e no seu ritmo</span>
-                </li>
-                <li>
-                  <span class="check-icon" aria-hidden="true">
-                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
-                  </span>
-                  <span>Orgulho da função e avaliação justa dos dois lados</span>
-                </li>
-              </ul>
-            </div>
-            <div class="bento-card__foot">
-              <button type="button" class="btn btn--dark" data-flow="profissional">
-                Quero trabalhar
-                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
-              </button>
-              <span style="font-size:0.84rem;color:var(--mut)">Zero dedução no teu turno</span>
-            </div>
-          </article>
-
-          <div class="bento-mini" data-reveal style="--delay: 60ms">
-            <div class="bento-mini__icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="3"/><path d="M16 2v4M8 2v4M3 10h18"/></svg>
-            </div>
-            <h4>Pronto pra escala 5x2</h4>
-            <p>Cobre folgas semanais recorrentes com os mesmos rostos de confiança da casa.</p>
-          </div>
-
-          <div class="bento-mini" data-reveal style="--delay: 120ms">
-            <div class="bento-mini__icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="9"/><path d="M12 7v5l3 2"/></svg>
-            </div>
-            <h4>Valor antes de aceitar</h4>
-            <p>Função, horário, endereço e valor fechados na tela antes da confirmação.</p>
-          </div>
-
-          <div class="bento-mini" data-reveal style="--delay: 180ms">
-            <div class="bento-mini__icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2 4 6v6c0 5 3.4 9.7 8 11 4.6-1.3 8-6 8-11V6l-8-4Z"/><path d="m9 12 2 2 4-4"/></svg>
-            </div>
-            <h4>Compromisso dos dois lados</h4>
-            <p>Histórico, avaliação mútua e confirmação de chegada no local do turno.</p>
-          </div>
-
-          <div class="bento-mini" data-reveal style="--delay: 240ms">
-            <div class="bento-mini__icon" aria-hidden="true">
-              <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M21 12a9 9 0 1 1-9-9c2.52 0 4.93 1 6.74 2.74L21 8"/><path d="M21 3v5h-5"/></svg>
-            </div>
-            <h4>Pix integral garantido</h4>
-            <p>Quem trabalha recebe 100% do valor combinado do turno direto na conta.</p>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <!-- 4. Scrollytelling Sticky: Como Funciona -->
-    <section class="sec sec-compact-top" id="como-funciona">
+    <!-- 3. Como funciona (logo após o Hero, direto ao ponto) -->
+    <section class="sec" id="como-funciona">
       <div class="wrap">
         <div class="sec-head" data-reveal>
           <span class="eyebrow">Como funciona</span>
           <h2>
-            <span class="mask-line"><span>Simples como chamar um carro.</span></span>
-            <span class="mask-line"><span>Sério como contratar.</span></span>
+            <span class="mask-line"><span>Simples de pedir.</span></span>
+            <span class="mask-line"><span>Seguro de trabalhar.</span></span>
           </h2>
-          <p class="sec-sub">Role ou toque em cada etapa para acompanhar a linha do turno — do pedido ao Pix.</p>
         </div>
 
         <div class="how-grid" id="how-grid">
@@ -342,26 +169,26 @@
             </div>
 
             <button type="button" class="how-step is-active" data-step="0" aria-pressed="true">
-              <span class="how-step__num">Passo 01</span>
-              <h3>A empresa publica ou o coringa se oferece</h3>
-              <p>A empresa informa função, data, horário e valor do turno. O profissional indica o que sabe fazer, o bairro e quando está livre.</p>
+              <span class="how-step__num">01</span>
+              <h3>Publica ou se oferece</h3>
+              <p>A empresa informa função, horário e valor. O coringa escolhe o que quer fazer.</p>
             </button>
 
             <button type="button" class="how-step" data-step="1" aria-pressed="false">
-              <span class="how-step__num">Passo 02</span>
-              <h3>Confirmação dupla antes do turno</h3>
-              <p>Conexão por função, distância e histórico — com horário, endereço e valor combinados pelos dois lados antes de sair de casa.</p>
+              <span class="how-step__num">02</span>
+              <h3>Os dois lados confirmam</h3>
+              <p>Tudo combinado na tela antes de sair de casa — sem surpresa no endereço ou no valor.</p>
             </button>
 
             <button type="button" class="how-step" data-step="2" aria-pressed="false">
-              <span class="how-step__num">Passo 03</span>
+              <span class="how-step__num">03</span>
               <h3>Turno feito, Pix na conta</h3>
-              <p>Check-in no local, avaliação dos dois lados e 100% do valor do turno direto no Pix para o profissional, sem dedução.</p>
+              <p>Check-in no local, avaliação mútua e 100% do valor para quem trabalhou.</p>
             </button>
           </div>
 
           <div class="how-stage" data-reveal="scale">
-            <div class="phone-frame" aria-label="Prévia interativa das telas do aplicativo">
+            <div class="phone-frame" aria-label="Prévia ilustrativa do aplicativo">
               <div class="phone-notch" aria-hidden="true"></div>
               <div class="phone-screen">
                 <div class="phone-topbar">
@@ -369,19 +196,18 @@
                     <svg viewBox="0 0 100 100" width="18" height="18" aria-hidden="true"><rect width="100" height="100" rx="22" fill="#101010"/><path d="M18 72V38l18 16 14-28 14 28 18-16v34z" fill="#F6F3EE"/><circle cx="18" cy="32" r="6" fill="#B08D3E"/><circle cx="50" cy="20" r="6" fill="#B08D3E"/><circle cx="82" cy="32" r="6" fill="#B08D3E"/></svg>
                     <b>CORINGA</b>
                   </span>
-                  <span class="phone-pill">Prévia do app</span>
+                  <span class="phone-pill">Prévia</span>
                 </div>
 
                 <!-- Tela 1 -->
                 <div class="app-panel is-active" data-panel="0" aria-hidden="false">
                   <div>
                     <span class="ap-eyebrow">Novo turno</span>
-                    <div class="ap-title">Publicar cobertura de sábado</div>
+                    <div class="ap-title">Cobertura de sábado</div>
                     <div class="ap-card">
-                      <div class="ap-row"><span>Função</span><strong>Garçom (salão)</strong></div>
-                      <div class="ap-row"><span>Data</span><strong>Sábado · 18h às 00h</strong></div>
-                      <div class="ap-row"><span>Valor do turno</span><strong class="tabular">R$ 150</strong></div>
-                      <div class="ap-row"><span>Pro profissional</span><strong style="color:var(--fx-green)">100% no Pix</strong></div>
+                      <div class="ap-row"><span>Função</span><strong>Garçom</strong></div>
+                      <div class="ap-row"><span>Horário</span><strong>18h às 00h</strong></div>
+                      <div class="ap-row"><span>Valor</span><strong class="tabular">R$ 150</strong></div>
                     </div>
                   </div>
                   <div class="ap-cta-mock">Publicar turno</div>
@@ -390,50 +216,126 @@
                 <!-- Tela 2 -->
                 <div class="app-panel" data-panel="1" aria-hidden="true">
                   <div>
-                    <span class="ap-eyebrow">Confirmação</span>
-                    <div class="ap-title">Coringa confirmado para o turno</div>
+                    <span class="ap-eyebrow">Confirmado</span>
+                    <div class="ap-title">Coringa a caminho</div>
                     <div class="ap-card">
                       <div class="ap-profile">
                         <div class="ap-avatar" aria-hidden="true">MC</div>
                         <div>
                           <strong style="display:block;font-size:0.96rem;color:var(--ink)">Exemplo ilustrativo</strong>
-                          <span style="font-size:0.78rem;color:var(--mut)">Garçom · Bairro próximo</span>
                           <div class="ap-status-ok">● Presença confirmada</div>
                         </div>
                       </div>
-                      <div class="ap-row"><span>Chegada prevista</span><strong class="tabular">17h45</strong></div>
+                      <div class="ap-row"><span>Chegada</span><strong class="tabular">17h45</strong></div>
                       <div class="ap-row"><span>Pagamento</span><strong>100% no Pix</strong></div>
                     </div>
                   </div>
-                  <div class="ap-cta-mock">Ver detalhes do turno</div>
+                  <div class="ap-cta-mock">Ver turno</div>
                 </div>
 
                 <!-- Tela 3 -->
                 <div class="app-panel" data-panel="2" aria-hidden="true">
                   <div>
-                    <span class="ap-eyebrow">Turno concluído</span>
-                    <div class="ap-title">A escala fechou. A casa abriu.</div>
+                    <span class="ap-eyebrow">Concluído</span>
+                    <div class="ap-title">A escala fechou.</div>
                     <div class="ap-pix-box">
-                      <div class="ap-pix-label">● Pix liberado sem dedução</div>
+                      <div class="ap-pix-label">● Pix liberado</div>
                       <div class="ap-pix-amount tabular">R$ 150</div>
-                      <div class="ap-pix-sub">Valor integral para o profissional</div>
-                    </div>
-                    <div class="ap-card" style="margin-top:14px">
-                      <div class="ap-row"><span>Check-in no local</span><strong style="color:var(--fx-green)">Registrado</strong></div>
-                      <div class="ap-row"><span>Avaliação mútua</span><strong>Aberta</strong></div>
+                      <div class="ap-pix-sub">100% para o profissional</div>
                     </div>
                   </div>
-                  <div class="ap-cta-mock">Chamar novamente</div>
+                  <div class="ap-cta-mock">Avaliar turno</div>
                 </div>
               </div>
             </div>
-            <p class="phone-note">Prévia ilustrativa da experiência prevista para 15/01/2027.</p>
+            <p class="phone-note">Prévia ilustrativa do aplicativo.</p>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 5. Bloco Escuro: A Virada da Escala + Linha Descendente de Funções -->
+    <!-- 4. Para empresas × Para profissionais (2 cards limpos, zero excesso) -->
+    <section class="sec sec-compact-top" id="dois-lados">
+      <div class="wrap">
+        <div class="sec-head" data-reveal>
+          <span class="eyebrow">Dois lados, um respeito</span>
+          <h2>
+            <span class="mask-line"><span>Feito para quem contrata</span></span>
+            <span class="mask-line"><span>e para quem trabalha.</span></span>
+          </h2>
+        </div>
+
+        <div class="sides-grid">
+          <article class="bento-card bento-card--empresa" data-reveal style="--delay: 40ms">
+            <div>
+              <span class="eyebrow eyebrow--on-dark">Para empresas</span>
+              <h3>A casa não fecha por falta de gente.</h3>
+              <ul class="check-list">
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span>Folga 5x2, falta e pico cobertos</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span>Presença confirmada antes do horário</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span>Sem mensalidade para entrar na lista</span>
+                </li>
+              </ul>
+            </div>
+            <div class="bento-card__foot">
+              <button type="button" class="btn btn--gold" data-flow="empresa">
+                Quero contratar
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+
+          <article class="bento-card bento-card--profissional" data-reveal style="--delay: 110ms">
+            <div>
+              <span class="eyebrow">Para profissionais</span>
+              <h3>Teu turno, teu Pix, sem desconto.</h3>
+              <ul class="check-list">
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span>Valor claro antes de aceitar</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span>100% do turno direto no Pix</span>
+                </li>
+                <li>
+                  <span class="check-icon" aria-hidden="true">
+                    <svg width="13" height="13" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="3" stroke-linecap="round" stroke-linejoin="round"><polyline points="20 6 9 17 4 12"/></svg>
+                  </span>
+                  <span>Perto de casa, no seu horário</span>
+                </li>
+              </ul>
+            </div>
+            <div class="bento-card__foot">
+              <button type="button" class="btn btn--dark" data-flow="profissional">
+                Quero trabalhar
+                <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
+              </button>
+            </div>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. Bloco Escuro: Linha Descendente de Funções -->
     <div class="dark-band" id="funcoes">
       <svg class="crown-watermark dark-band__watermark" viewBox="0 0 100 100" aria-hidden="true">
         <path d="M18 72V38l18 16 14-28 14 28 18-16v34z" fill="currentColor"/>
@@ -443,16 +345,15 @@
       </svg>
 
       <div class="wrap roles-layout">
-        <!-- Coluna fixa (contexto + foto editorial) -->
         <div class="roles-sticky">
           <div data-reveal>
-            <span class="eyebrow eyebrow--on-dark">A virada da escala 5x2</span>
+            <span class="eyebrow eyebrow--on-dark">Escala 5x2</span>
             <h2>
               <span class="mask-line"><span>A folga aumentou.</span></span>
-              <span class="mask-line"><span>O furo também.</span></span>
+              <span class="mask-line"><span>A gente cobre.</span></span>
             </h2>
             <p class="sec-sub">
-              Com a jornada 5x2, quem abre todo dia precisa de reforço toda semana — não só na emergência. Acompanhe na linha ao lado as funções que movem a operação.
+              As funções que mantêm bar, restaurante, padaria, mercado e farmácia funcionando todos os dias.
             </p>
           </div>
 
@@ -464,24 +365,13 @@
                 height="864"
                 loading="lazy"
                 data-parallax="22"
-                alt="Equipe brasileira de restaurante em ritmo durante o serviço da noite sob iluminação quente"
+                alt="Equipe brasileira de restaurante em ritmo durante o serviço da noite"
               >
             </div>
             <p class="img-caption img-caption--on-dark">Imagem ilustrativa</p>
           </div>
-
-          <div class="cta-row" style="margin-top:26px" data-reveal style="--delay: 160ms">
-            <button type="button" class="btn btn--gold" data-flow="empresa">
-              Quero contratar
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
-            </button>
-            <button type="button" class="btn btn--ghost-light" data-flow="profissional">
-              Sou coringa
-            </button>
-          </div>
         </div>
 
-        <!-- Linha descendente animada de funções (desenha conforme o scroll) -->
         <div class="roles-timeline" id="roles-timeline" aria-label="Linha de funções disponíveis na plataforma">
           <div class="roles-rail" aria-hidden="true">
             <div class="roles-rail__fill" id="roles-rail-fill"></div>
@@ -493,7 +383,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">01</span>
                 <h3>Garçom</h3>
-                <p>Salão e atendimento em almoço, jantar, sexta e sábado — da abertura ao fechamento da conta.</p>
+                <p>Salão e atendimento em almoço, jantar e fim de semana.</p>
               </div>
             </li>
             <li class="role-node" data-role-node>
@@ -501,7 +391,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">02</span>
                 <h3>Cozinha</h3>
-                <p>Pré-preparo, chapa, fogão e montagem de pratos para o ritmo da casa não cair no pico.</p>
+                <p>Pré-preparo, chapa e montagem nos horários de pico.</p>
               </div>
             </li>
             <li class="role-node" data-role-node>
@@ -509,7 +399,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">03</span>
                 <h3>Caixa</h3>
-                <p>Frente de caixa organizada em padarias, mercados, farmácias e restaurantes de bairro.</p>
+                <p>Atendimento e fechamento em padarias, mercados e farmácias.</p>
               </div>
             </li>
             <li class="role-node" data-role-node>
@@ -517,7 +407,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">04</span>
                 <h3>Bar</h3>
-                <p>Bebidas, chope e café em happy hour, fim de semana e datas cheias sem fila no balcão.</p>
+                <p>Bebidas, chope e café em noites cheias e eventos.</p>
               </div>
             </li>
             <li class="role-node" data-role-node>
@@ -525,7 +415,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">05</span>
                 <h3>Estoque</h3>
-                <p>Descarga, reposição de prateleira e conferência de mercadoria em mercados, adegas e lojas.</p>
+                <p>Reposição e conferência para lojas, adegas e mercados.</p>
               </div>
             </li>
             <li class="role-node" data-role-node>
@@ -533,7 +423,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">06</span>
                 <h3>Limpeza</h3>
-                <p>Higiene e organização antes da abertura ou no pós-turno para deixar tudo no padrão.</p>
+                <p>Organização e higiene antes de abrir ou após o turno.</p>
               </div>
             </li>
             <li class="role-node" data-role-node>
@@ -541,7 +431,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">07</span>
                 <h3>Entrega</h3>
-                <p>Separação, conferência de pedidos e apoio de expedição nos horários de maior movimento.</p>
+                <p>Separação de pedidos e reforço na expedição.</p>
               </div>
             </li>
             <li class="role-node" data-role-node>
@@ -549,7 +439,7 @@
               <div class="role-card">
                 <span class="role-idx tabular">08</span>
                 <h3>Eventos</h3>
-                <p>Reforço para recepção, salão, bar e apoio geral em festas e viradas de calendário.</p>
+                <p>Apoio de salão, bar e recepção em datas especiais.</p>
               </div>
             </li>
           </ol>
@@ -557,7 +447,7 @@
       </div>
     </div>
 
-    <!-- 6. Confiança dos Dois Lados -->
+    <!-- 6. Confiança (enxuto, visual forte) -->
     <section class="sec" id="confianca">
       <div class="wrap split">
         <div data-reveal="scale">
@@ -568,57 +458,47 @@
               height="1152"
               loading="lazy"
               data-parallax="24"
-              alt="Profissional coringa confiante segurando bandeja com xícaras de café e copos de água em cafeteria iluminada"
+              alt="Profissional coringa confiante segurando bandeja em cafeteria iluminada"
             >
           </div>
           <p class="img-caption">Imagem ilustrativa</p>
         </div>
 
         <div data-reveal style="--delay: 90ms">
-          <span class="eyebrow">Confiança dos dois lados</span>
+          <span class="eyebrow">Confiança</span>
           <h2>
             <span class="mask-line"><span>A certeza de que</span></span>
             <span class="mask-line"><span>alguém aparece.</span></span>
           </h2>
-          <p class="sec-sub" style="margin-top:18px;color:var(--mut);font-size:var(--fs-lead);line-height:1.65">
-            O produto não é só o aplicativo — é a tranquilidade de abrir a casa com o time completo. E, para o profissional, a segurança de saber o valor antes e receber 100% no Pix.
-          </p>
 
           <div class="trust-points">
             <div class="trust-item" data-reveal style="--delay: 60ms">
               <strong>Confirmação dupla</strong>
-              <p>Os dois lados confirmam horário, endereço e valor antes do turno começar.</p>
+              <p>Combinado antes do turno começar.</p>
             </div>
             <div class="trust-item" data-reveal style="--delay: 120ms">
               <strong>Avaliação mútua</strong>
-              <p>Tanto a empresa quanto o profissional constroem reputação real turno a turno.</p>
+              <p>Reputação real dos dois lados.</p>
             </div>
             <div class="trust-item" data-reveal style="--delay: 180ms">
               <strong>Favoritos da casa</strong>
-              <p>Quem trabalhou bem pode ser chamado de volta com prioridade nas próximas folgas.</p>
+              <p>Chame de volta quem mandou bem.</p>
             </div>
             <div class="trust-item" data-reveal style="--delay: 240ms">
-              <strong>Respeito à profissão</strong>
-              <p>Valor combinado na tela e 100% no Pix para o profissional, sem surpresa no fim.</p>
+              <strong>Pix integral</strong>
+              <p>100% do valor pro profissional.</p>
             </div>
-          </div>
-
-          <div class="cta-row" style="margin-top:28px">
-            <button type="button" class="btn btn--dark" data-flow="profissional">
-              Quero ser coringa
-              <svg class="arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true"><path d="M5 12h14"/><path d="m13 5 7 7-7 7"/></svg>
-            </button>
           </div>
         </div>
       </div>
     </section>
 
-    <!-- 7. FAQ Acordeão Fluido -->
+    <!-- 7. FAQ curto -->
     <section class="sec sec-compact-top" id="perguntas">
       <div class="wrap">
         <div class="sec-head sec-head--center" data-reveal>
-          <span class="eyebrow eyebrow--center">Perguntas frequentes</span>
-          <h2>Antes de entrar na lista</h2>
+          <span class="eyebrow eyebrow--center">Dúvidas</span>
+          <h2>Antes de entrar</h2>
         </div>
 
         <div class="faq-list">
@@ -629,19 +509,19 @@
             </button>
             <div class="faq-panel" id="faq-1">
               <div class="faq-panel-inner">
-                <p>A estreia está marcada para <strong>15 de janeiro de 2027</strong>. Quem entra agora na lista de espera é chamado primeiro por cidade e categoria.</p>
+                <p>Em <strong>15 de janeiro de 2027</strong>. A lista de espera é chamada primeiro por cidade.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item" data-reveal style="--delay: 90ms">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-2">
-              <span>Como vai funcionar a cobrança para a empresa?</span>
+              <span>Como funciona a cobrança para a empresa?</span>
               <span class="faq-plus" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-2">
               <div class="faq-panel-inner">
-                <p>Sem mensalidade para entrar na lista de espera. A taxa de serviço será cobrada apenas quando o turno acontecer — nunca descontada do profissional. As condições finais de estreia serão divulgadas em <strong>15 de janeiro de 2027</strong>.</p>
+                <p>Sem mensalidade na lista de espera. A taxa de serviço é divulgada na estreia e nunca sai do bolso do profissional.</p>
               </div>
             </div>
           </div>
@@ -653,19 +533,19 @@
             </button>
             <div class="faq-panel" id="faq-3">
               <div class="faq-panel-inner">
-                <p><strong>100% do valor combinado do turno</strong>, via Pix logo após o trabalho. Nenhum centavo é descontado do profissional.</p>
+                <p><strong>100% do valor combinado</strong>, via Pix após o turno.</p>
               </div>
             </div>
           </div>
 
           <div class="faq-item" data-reveal style="--delay: 190ms">
             <button type="button" class="faq-trigger" aria-expanded="false" aria-controls="faq-4">
-              <span>Preciso ter MEI ou experiência formal para entrar na lista?</span>
+              <span>Preciso de MEI para entrar na lista?</span>
               <span class="faq-plus" aria-hidden="true"></span>
             </button>
             <div class="faq-panel" id="faq-4">
               <div class="faq-panel-inner">
-                <p>Não para entrar na lista de espera. Conte o que você já faz e sua disponibilidade; a verificação completa acontece na abertura da sua cidade.</p>
+                <p>Não. A verificação acontece na abertura da sua cidade.</p>
               </div>
             </div>
           </div>
@@ -673,15 +553,14 @@
       </div>
     </section>
 
-    <!-- 8. CTA Final Monolítico -->
+    <!-- 8. CTA Final -->
     <section class="final-cta" id="final-cta">
       <div class="wrap" data-reveal>
-        <span class="eyebrow eyebrow--center">15 de janeiro · lista de espera</span>
+        <span class="eyebrow eyebrow--center">15 de janeiro</span>
         <h2>
           <span class="mask-line"><span>Faltou gente?</span></span>
           <span class="mask-line"><span><em class="final-accent">Vai de Coringa.</em></span></span>
         </h2>
-        <p class="sec-sub">O profissional que joga em qualquer posição — com respeito de ofício para quem trabalha e previsibilidade para quem abre todo dia.</p>
         <div class="cta-row">
           <button type="button" class="btn btn--dark" data-flow="empresa">
             Quero contratar
@@ -693,13 +572,13 @@
           </button>
         </div>
         <p class="social-note">
-          Acompanhe a estreia no Instagram <a href="https://instagram.com/vaidecoringa" target="_blank" rel="noopener">@vaidecoringa</a>
+          <a href="https://instagram.com/vaidecoringa" target="_blank" rel="noopener">@vaidecoringa</a>
         </p>
       </div>
     </section>
   </main>
 
-  <!-- Footer Monolítico -->
+  <!-- Footer -->
   <footer class="site-footer">
     <svg class="crown-watermark footer-watermark" viewBox="0 0 100 100" aria-hidden="true">
       <path d="M18 72V38l18 16 14-28 14 28 18-16v34z" fill="currentColor"/>
@@ -725,15 +604,15 @@
             </span>
           </a>
           <p class="footer-tagline">
-            Cobertura de folga, falta e pico para quem abre todo dia — com o profissional tratado como classe, não como bico.
+            Cobertura de escala com respeito de ofício.
           </p>
         </div>
 
         <div class="footer-col">
-          <h4>Navegação</h4>
+          <h4>Mapa</h4>
           <ul>
-            <li><a href="#dois-lados">Dois lados</a></li>
             <li><a href="#como-funciona">Como funciona</a></li>
+            <li><a href="#dois-lados">Para quem é</a></li>
             <li><a href="#funcoes">Funções</a></li>
             <li><a href="#perguntas">Perguntas</a></li>
           </ul>
@@ -743,26 +622,26 @@
           <h4>Lista de espera</h4>
           <ul>
             <li><button type="button" data-flow="empresa">Quero contratar</button></li>
-            <li><button type="button" data-flow="profissional">Sou coringa</button></li>
-            <li><a href="https://instagram.com/vaidecoringa" target="_blank" rel="noopener">Instagram @vaidecoringa</a></li>
+            <li><button type="button" data-flow="profissional">Quero trabalhar</button></li>
+            <li><a href="https://instagram.com/vaidecoringa" target="_blank" rel="noopener">@vaidecoringa</a></li>
           </ul>
         </div>
       </div>
 
       <div class="footer-bottom">
-        <span>Vai de Coringa · Estreia do aplicativo em 15/01/2027.</span>
-        <span>Imagens e telas do aplicativo são ilustrativas.</span>
+        <span>Vai de Coringa · Estreia em 15/01/2027.</span>
+        <span>Imagens e telas ilustrativas.</span>
       </div>
     </div>
   </footer>
 
-  <!-- Sticky CTA Mobile (aparece apenas após sair do Hero) -->
+  <!-- Sticky CTA Mobile -->
   <div class="mobile-sticky" id="mobile-sticky" aria-label="Ações rápidas">
     <button type="button" class="btn btn--light" data-flow="empresa">Contratar</button>
-    <button type="button" class="btn btn--gold" data-flow="profissional">Sou coringa</button>
+    <button type="button" class="btn btn--gold" data-flow="profissional">Trabalhar</button>
   </div>
 
-  <!-- Sheet / Modal Cadastro em Etapas v2 (pronto para conectar a /api/lead na Vercel) -->
+  <!-- Sheet / Modal Cadastro em Etapas -->
   <div class="overlay" id="overlay" role="dialog" aria-modal="true" aria-labelledby="flow-title" aria-hidden="true">
     <div class="sheet">
       <div class="sheet-top">
